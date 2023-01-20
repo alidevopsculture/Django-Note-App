@@ -1,2 +1,0 @@
-
-# Django-Note-App/ notesapp
